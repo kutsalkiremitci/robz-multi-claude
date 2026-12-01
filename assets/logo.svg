@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Robz Multi Claude simgesi: GitHub koyu zemininde beyaz R, turuncu M, mavi C ve iki renkli alt çizgi
+       (Robz Hub / DPI / Meet ile aynı aile; iki renk, yan yana açık iki Claude profilini anlatır). -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b222c"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="484" height="484" rx="108" fill="url(#tile)"/>
+  <rect x="15.5" y="15.5" width="481" height="481" rx="106.5" fill="none" stroke="#3d444d" stroke-width="3"/>
+  <g transform="translate(25 0) skewX(-9)" fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <!-- R -->
+    <path d="M82 322V182h36a35 35 0 0 1 0 70H82m34 0 40 70" stroke="#f0f6fc"/>
+    <!-- M -->
+    <path d="M206 322V182l60 86 60-86v140" stroke="#fb8f44"/>
+    <!-- C -->
+    <path d="M460 197A48 70 0 1 0 460 307" stroke="#4493f8"/>
+  </g>
+  <rect x="104" y="372" width="146" height="18" rx="9" fill="#fb8f44"/>
+  <rect x="262" y="372" width="146" height="18" rx="9" fill="#4493f8"/>
+</svg>

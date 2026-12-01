@@ -1,0 +1,7 @@
+*.log
+src/windows/claude-profile*.exe
+src/windows/claude-profile.sources
+__pycache__/
+.DS_Store
+Thumbs.db
+node_modules/

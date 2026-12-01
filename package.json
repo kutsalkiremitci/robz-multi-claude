@@ -1,0 +1,13 @@
+{
+  "name": "robz-multi-claude",
+  "private": true,
+  "description": "Several Claude Desktop accounts side by side on Windows. Only used to render the README images.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "banners": "node scripts/render-banners.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.0"
+  }
+}
