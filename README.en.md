@@ -46,14 +46,12 @@
 - [Installation](#installation)
 - [Usage](#usage)
 - [Signing in](#signing-in)
-- [About antivirus software](#about-antivirus-software)
 - [How it works](#how-it-works)
 - [Known limitations](#known-limitations)
 - [Security and privacy](#security-and-privacy)
 - [FAQ](#faq)
 - [Uninstall](#uninstall)
 - [Development](#development)
-- [Credits](#credits)
 - [Support and contributing](#support-and-contributing)
 - [Legal notice](#legal-notice)
 - [License](#license)
@@ -98,9 +96,6 @@ its own data folder. The result behaves as if several Claude Desktop apps were i
       accounts.</td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><b>Antivirus friendly</b><br>
-      Shortcuts never run a hidden PowerShell; they start a small launcher built from source on your computer. Tested
-      with Kaspersky, no exception needed.</td>
     <td width="33%" valign="top"><b>No admin rights</b><br>
       Everything installs in your user folder. No Windows elevation prompt, no system setting changes.</td>
     <td width="33%" valign="top"><b>Collects nothing</b><br>
@@ -187,22 +182,6 @@ open, usually your regular one. To sign in to the right profile:
 
 You sign in once: the profile stays signed in when you close and reopen it, and after a restart.
 
-## About antivirus software
-
-In multi-claude, which Robz Multi Claude is based on, profile shortcuts started a hidden PowerShell window. Antivirus
-software can treat that pattern as a malicious shortcut: Kaspersky flagged and deleted those shortcuts as
-`HEUR:Trojan.WinLNK.Agent.gen`.
-
-In Robz Multi Claude, shortcuts start a small program, `claude-profile.exe`. It is never downloaded:
-`multi-claude add` builds it on your computer from the source that comes with the install
-([`Launcher.cs`](src/windows/Launcher.cs)), with the .NET Framework compiler that Windows already has. In testing
-with Kaspersky Plus, neither the program nor the shortcuts were flagged, and no exception was needed.
-
-- If a shortcut left over from the original multi-claude was flagged, run `multi-claude add <name> --color <color>`
-  once more; the shortcut moves to the new launcher.
-- If another antivirus complains, please [report it](https://github.com/kutsalkiremitci/robz-multi-claude/issues)
-  with the antivirus name and the detection name.
-
 ## How it works
 
 - **A profile is a separate data folder.** Claude Desktop is an Electron app that runs one instance per data folder
@@ -241,8 +220,7 @@ Some Claude features are registered once per computer, so profiles share them:
 - **No network.** The `multi-claude` command and the launcher connect to no server. Installing from the internet, the
   script downloads only the release archive from GitHub and checks it against the SHA-256 written into it; releases
   carry GitHub build provenance attestations.
-- **The launcher leaves browser settings alone.** Only the command itself repairs the Claude in Chrome entry: a
-  program without a reputation rewriting a browser's registry entry is what antivirus behavior checks look for.
+- **The launcher leaves browser settings alone.** Only the command itself repairs the Claude in Chrome entry.
 - **No admin rights.** It adds its own folder to your user PATH and puts shortcuts in the Start menu and on the
   Desktop.
 
@@ -322,15 +300,8 @@ assets/logo.svg        the Robz Multi Claude icon
 workflow runs the tests, builds the archives and installers, writes their SHA-256 into the installers and publishes
 the release with provenance attestations.
 
-## Credits
-
-- **[multi-claude](https://github.com/thomasog/multi-claude)** (thomasog and contributors): the project Robz Multi
-  Claude is based on. The profile, icon recoloring and taskbar ideas and the Windows, macOS and Linux code come from it.
-  MIT licensed.
-
 ## Support and contributing
 
-- **Setup help:** free support on the [Discord](https://discord.gg/UyyEn7SHm4) server.
 - **Bugs and ideas:** [open an issue](https://github.com/kutsalkiremitci/robz-multi-claude/issues). Adding the output
   of `multi-claude doctor` and the profile's `%USERPROFILE%\.multi-claude\profiles\<name>\open.log` speeds things up.
 - **Contributing:** pull requests for code, translations or docs are welcome. Guidelines:
@@ -347,4 +318,4 @@ the release with provenance attestations.
 
 ## License
 
-[MIT](LICENSE). multi-claude's copyright notice is kept in the license file.
+This project is licensed under the [MIT License](LICENSE).

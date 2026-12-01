@@ -46,14 +46,12 @@
 - [Kurulum](#kurulum)
 - [Kullanım](#kullanım)
 - [Hesaplara giriş](#hesaplara-giriş)
-- [Antivirüs yazılımları hakkında](#antivirüs-yazılımları-hakkında)
 - [Nasıl çalışır](#nasıl-çalışır)
 - [Bilinen sınırlamalar](#bilinen-sınırlamalar)
 - [Güvenlik ve gizlilik](#güvenlik-ve-gizlilik)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
 - [Kaldırma](#kaldırma)
 - [Geliştirme](#geliştirme)
-- [Teşekkür](#teşekkür)
 - [Destek ve katkı](#destek-ve-katkı)
 - [Yasal uyarı](#yasal-uyarı)
 - [Lisans](#lisans)
@@ -97,9 +95,6 @@ açar. Sonuç, bilgisayarınızda birden çok Claude Desktop kuruluymuş gibi da
       karışmaz.</td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><b>Antivirüs dostu</b><br>
-      Kısayollar gizli PowerShell çalıştırmaz; bilgisayarınızda kaynak koddan derlenen küçük bir başlatıcıyı açar.
-      Kaspersky ile denendi, istisna gerekmez.</td>
     <td width="33%" valign="top"><b>Yönetici izni gerekmez</b><br>
       Her şey kullanıcı klasörünüze kurulur. Windows onay penceresi açılmaz, sistem ayarı değişmez.</td>
     <td width="33%" valign="top"><b>Veri toplamaz</b><br>
@@ -188,22 +183,6 @@ Claude'a, çoğunlukla normal Claude'unuza verir. Profile doğru girmek için:
 
 Giriş bir kez yapılır: profil kapatılıp açıldığında, bilgisayar yeniden başlatıldığında da hesabında kalır.
 
-## Antivirüs yazılımları hakkında
-
-Robz Multi Claude'un dayandığı multi-claude'da profil kısayolları gizli bir PowerShell penceresi başlatıyordu.
-Antivirüs yazılımları bu yapıyı zararlı kısayol sayabilir: Kaspersky bu kısayolları
-`HEUR:Trojan.WinLNK.Agent.gen` olarak işaretleyip siliyordu.
-
-Robz Multi Claude'da kısayollar `claude-profile.exe` adlı küçük bir programı açar. Bu program internetten indirilmez:
-`multi-claude add`, kurulumla gelen kaynak koddan ([`Launcher.cs`](src/windows/Launcher.cs)) Windows'ta hazır bulunan
-.NET Framework derleyicisiyle onu sizin bilgisayarınızda derler. Kaspersky Plus ile yapılan denemede ne program ne de
-kısayollar işaretlendi; istisna eklemeniz gerekmedi.
-
-- Eski multi-claude'dan kalan bir kısayol işaretlendiyse `multi-claude add <ad> --color <renk>` komutunu bir kez daha
-  çalıştırın; kısayol yeni başlatıcıya geçer.
-- Başka bir antivirüs uyarı verirse lütfen [bildirin](https://github.com/kutsalkiremitci/robz-multi-claude/issues):
-  antivirüsün adını ve tespit adını ekleyin.
-
 ## Nasıl çalışır
 
 - **Profil, ayrı bir veri klasörüdür.** Claude Desktop, her veri klasörü için ayrı bir örnek çalıştıran bir Electron
@@ -246,8 +225,7 @@ Bazı Claude özellikleri bilgisayar başına bir kez kaydedilir; profiller bunl
 - **Ağa bağlanmaz.** `multi-claude` komutu ve başlatıcı hiçbir sunucuya bağlanmaz. İnternetten kurulumda betik yalnız
   GitHub'daki sürüm arşivini indirir ve içine yazılmış SHA-256 özetiyle doğrular; sürümler GitHub derleme kaynağı
   kanıtı (build provenance attestation) taşır.
-- **Tarayıcı ayarlarına başlatıcı dokunmaz.** Claude in Chrome kaydını yalnız komutun kendisi düzeltir; kimliği
-  bilinmeyen bir programın tarayıcı kaydını değiştirmesi antivirüslerin aradığı davranıştır.
+- **Tarayıcı ayarlarına başlatıcı dokunmaz.** Claude in Chrome kaydını yalnız komutun kendisi düzeltir.
 - **Yönetici izni istemez.** Kullanıcı PATH'ine kendi klasörünü ekler, Başlat menüsüne ve masaüstüne kısayol koyar.
 
 Güvenlik açığı bildirmek için: [SECURITY.md](SECURITY.md).
@@ -327,15 +305,8 @@ assets/logo.svg        Robz Multi Claude simgesi
 yazılır ve `vX.Y.Z` etiketi gönderilir. İş akışı testleri çalıştırır, arşivleri ve kurulum betiklerini hazırlar,
 SHA-256 özetlerini betiklere yazar ve sürümü kaynak kanıtıyla yayınlar.
 
-## Teşekkür
-
-- **[multi-claude](https://github.com/thomasog/multi-claude)** (thomasog ve katkıda bulunanlar): Robz Multi Claude'un
-  dayandığı proje. Profil, simge boyama ve görev çubuğu fikri ile Windows, macOS ve Linux kodu ondan gelir. MIT
-  lisanslıdır.
-
 ## Destek ve katkı
 
-- **Kurulum desteği:** [Discord](https://discord.gg/UyyEn7SHm4) sunucusunda ücretsiz destek verilmektedir.
 - **Hata ve öneriler:** [sorun bildirebilirsiniz](https://github.com/kutsalkiremitci/robz-multi-claude/issues).
   `multi-claude doctor` çıktısını ve profilin `%USERPROFILE%\.multi-claude\profiles\<ad>\open.log` dosyasını eklemeniz
   çözümü hızlandırır.
@@ -353,4 +324,4 @@ SHA-256 özetlerini betiklere yazar ve sürümü kaynak kanıtıyla yayınlar.
 
 ## Lisans
 
-[MIT](LICENSE). multi-claude'un telif bildirimi lisans dosyasında korunmuştur.
+Bu proje [MIT lisansı](LICENSE) ile lisanslanmıştır.
