@@ -1,125 +1,125 @@
 <p align="center">
-  <img src="docs/banner-tr.png" alt="Robz Multi Claude: Claude Desktop'ta birden çok hesabı aynı anda kullanmak için Windows aracı. Sağda multi-claude komutunun renk seçicisi." width="100%">
+  <img src="docs/banner-en.png" alt="Robz Multi Claude: a Windows tool to use several Claude Desktop accounts at once. On the right, the color picker of the multi-claude command." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/releases/latest"><img src="https://img.shields.io/github/v/release/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;label=s%C3%BCr%C3%BCm&amp;labelColor=0d1117&amp;color=bd561d" alt="Son sürüm"></a>
-  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/releases"><img src="https://img.shields.io/github/downloads/kutsalkiremitci/robz-multi-claude/total?style=flat-square&amp;label=indirme&amp;labelColor=0d1117&amp;color=bd561d" alt="Toplam indirme"></a>
-  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/stargazers"><img src="https://img.shields.io/github/stars/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;logo=github&amp;label=y%C4%B1ld%C4%B1z&amp;labelColor=0d1117&amp;color=e3b341" alt="GitHub yıldızları"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;label=lisans&amp;labelColor=0d1117&amp;color=3d444d" alt="Lisans: MIT"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d444d?style=flat-square&amp;labelColor=0d1117" alt="Windows 10 ve 11">
-  <img src="https://img.shields.io/badge/y%C3%B6netici%20izni-gerekmez-3d444d?style=flat-square&amp;labelColor=0d1117" alt="Yönetici izni gerekmez">
-  <img src="https://img.shields.io/badge/Claude%20Desktop-Microsoft%20Store%20%C2%B7%20claude.ai-3d444d?style=flat-square&amp;labelColor=0d1117" alt="Claude Desktop: Microsoft Store ya da claude.ai sürümü">
+  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/releases/latest"><img src="https://img.shields.io/github/v/release/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;label=release&amp;labelColor=0d1117&amp;color=bd561d" alt="Latest release"></a>
+  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/releases"><img src="https://img.shields.io/github/downloads/kutsalkiremitci/robz-multi-claude/total?style=flat-square&amp;label=downloads&amp;labelColor=0d1117&amp;color=bd561d" alt="Total downloads"></a>
+  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/stargazers"><img src="https://img.shields.io/github/stars/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;logo=github&amp;label=stars&amp;labelColor=0d1117&amp;color=e3b341" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/kutsalkiremitci/robz-multi-claude?style=flat-square&amp;label=license&amp;labelColor=0d1117&amp;color=3d444d" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d444d?style=flat-square&amp;labelColor=0d1117" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/admin%20rights-not%20needed-3d444d?style=flat-square&amp;labelColor=0d1117" alt="No admin rights needed">
+  <img src="https://img.shields.io/badge/Claude%20Desktop-Microsoft%20Store%20%C2%B7%20claude.ai-3d444d?style=flat-square&amp;labelColor=0d1117" alt="Claude Desktop: Microsoft Store or claude.ai version">
 </p>
 
 <p align="center">
-  <a href="#kurulum"><img src="https://img.shields.io/badge/%C3%9CCRETS%C4%B0Z%20KUR-WINDOWS%2010%20%C2%B7%2011-bd561d?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Im02LjUgOS41IDUuNSA1LjUgNS41LTUuNSIvPjxwYXRoIGQ9Ik00IDIwLjVoMTYiLz48L3N2Zz4%3D&amp;labelColor=8f3f11" alt="Ücretsiz kur: Windows 10 ve 11"></a>
-  <a href="docs/how-it-works.md"><img src="https://img.shields.io/badge/NASIL-%C3%87ALI%C5%9EIR%3F-21262d?style=for-the-badge" alt="Nasıl çalışır?"></a>
-  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/stargazers"><img src="https://img.shields.io/github/stars/kutsalkiremitci/robz-multi-claude?style=for-the-badge&amp;logo=github&amp;label=YILDIZ%20VER&amp;labelColor=0d1117&amp;color=e3b341" alt="GitHub'da yıldız ver"></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/FREE%20INSTALL-WINDOWS%2010%20%C2%B7%2011-bd561d?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Im02LjUgOS41IDUuNSA1LjUgNS41LTUuNSIvPjxwYXRoIGQ9Ik00IDIwLjVoMTYiLz48L3N2Zz4%3D&amp;labelColor=8f3f11" alt="Free install: Windows 10 and 11"></a>
+  <a href="docs/how-it-works.md"><img src="https://img.shields.io/badge/HOW%20IT-WORKS-21262d?style=for-the-badge" alt="How it works"></a>
+  <a href="https://github.com/kutsalkiremitci/robz-multi-claude/stargazers"><img src="https://img.shields.io/github/stars/kutsalkiremitci/robz-multi-claude?style=for-the-badge&amp;logo=github&amp;label=STAR&amp;labelColor=0d1117&amp;color=e3b341" alt="Star on GitHub"></a>
   <br>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/ENGLISH-21262d?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NSAzMCI%2BCiAgPHJlY3Qgd2lkdGg9IjQ1IiBoZWlnaHQ9IjMwIiBmaWxsPSIjMDEyMTY5Ii8%2BCiAgPHBhdGggZD0iTTAsMCBMNDUsMzAgTTQ1LDAgTDAsMzAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI2Ii8%2BCiAgPHBhdGggZD0iTTAsMCBMNDUsMzAgTTQ1LDAgTDAsMzAiIHN0cm9rZT0iI0M4MTAyRSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8cGF0aCBkPSJNMjIuNSwwIFYzMCBNMCwxNSBINDUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI5Ii8%2BCiAgPHBhdGggZD0iTTIyLjUsMCBWMzAgTTAsMTUgSDQ1IiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iNS40Ii8%2BCjwvc3ZnPgo%3D" alt="English"></a>
-  <a href="https://discord.gg/UyyEn7SHm4"><img src="https://img.shields.io/badge/DISCORD-DESTEK-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=4752C4" alt="Discord: destek"></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/T%C3%9CRK%C3%87E-21262d?style=for-the-badge" alt="Türkçe"></a>
+  <a href="https://discord.gg/UyyEn7SHm4"><img src="https://img.shields.io/badge/DISCORD-SUPPORT-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=4752C4" alt="Discord: support"></a>
 </p>
 
-<h3 align="center">Claude Desktop'ta birden çok hesabı aynı anda ve birbirinden bağımsız kullanmak için açık kaynak araç: Windows</h3>
+<h3 align="center">An open-source tool to use several Claude Desktop accounts at once, each on its own: Windows</h3>
 
 <p align="center">
-  <b>Robz Multi Claude</b>, resmî Claude Desktop uygulamasını her hesap için ayrı bir veri klasörüyle başlatır.<br>
-  Her hesap kendi penceresinde; kendi oturumu, ayarları ve görev çubuğunda kendi renginde bir düğmeyle açılır.<br>
-  Uygulamanın kendisine dokunmaz, oturum bilgilerinizi okumaz ve hiçbir sunucuya bağlanmaz.
+  <b>Robz Multi Claude</b> starts the official Claude Desktop app with a separate data folder for each account.<br>
+  Every account opens in its own window, with its own sign-in, its own settings and its own colored taskbar button.<br>
+  It never modifies the app, never reads your sign-ins and never connects to a server.
 </p>
 
 > [!NOTE]
-> **Resmî bir Anthropic ürünü değildir.** Robz Multi Claude bağımsız, açık kaynak bir projedir; Anthropic ile bağlantılı
-> değildir ve Anthropic tarafından onaylanmamıştır. Claude ve Anthropic, Anthropic, PBC'nin ticari markalarıdır. Her
-> profil kendi hesabıyla, o hesabın aboneliği ve kullanım sınırlarıyla çalışır.
+> **Not an Anthropic product.** Robz Multi Claude is an independent, open-source project, not affiliated with or
+> endorsed by Anthropic. Claude and Anthropic are trademarks of Anthropic, PBC. Each profile runs on its own account,
+> with that account's subscription and usage limits.
 
 > [!IMPORTANT]
-> **Yeni bir profile girerken** "Google ile devam et" düğmesini değil **e-postayla girişi** kullanın ve doğrulama
-> kodunu profilin penceresine yazın. Tarayıcıdan dönen giriş bağlantısı aksi hâlde normal Claude'unuza gidebilir.
-> Ayrıntılar: [Hesaplara giriş](#hesaplara-giriş).
+> **When you sign in to a new profile**, use **e-mail sign-in** rather than "Continue with Google", and type the code
+> in the profile's window. Otherwise the sign-in link coming back from the browser can go to your regular Claude.
+> Details: [Signing in](#signing-in).
 
-## İçindekiler
+## Contents
 
-- [Neden Robz Multi Claude?](#neden-robz-multi-claude)
-- [Özellikler](#özellikler)
-- [Kurulum](#kurulum)
-- [Kullanım](#kullanım)
-- [Hesaplara giriş](#hesaplara-giriş)
-- [Nasıl çalışır](#nasıl-çalışır)
-- [Bilinen sınırlamalar](#bilinen-sınırlamalar)
-- [Güvenlik ve gizlilik](#güvenlik-ve-gizlilik)
-- [Sık sorulan sorular](#sık-sorulan-sorular)
-- [Kaldırma](#kaldırma)
-- [Geliştirme](#geliştirme)
-- [Destek ve katkı](#destek-ve-katkı)
-- [Yasal uyarı](#yasal-uyarı)
-- [Lisans](#lisans)
+- [Why Robz Multi Claude?](#why-robz-multi-claude)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Signing in](#signing-in)
+- [How it works](#how-it-works)
+- [Known limitations](#known-limitations)
+- [Security and privacy](#security-and-privacy)
+- [FAQ](#faq)
+- [Uninstall](#uninstall)
+- [Development](#development)
+- [Support and contributing](#support-and-contributing)
+- [Legal notice](#legal-notice)
+- [License](#license)
 
-## Neden Robz Multi Claude?
+## Why Robz Multi Claude?
 
-Claude Desktop bir bilgisayarda tek hesapla çalışır. İş ve kişisel hesap gibi iki hesabınız varsa her geçişte çıkış
-yapıp yeniden girmeniz gerekir; iki hesap aynı anda açık kalamaz. Hesap değiştirme araçları da tek bir uygulamanın
-oturumunu değiştirir ve bunun için Claude'u yeniden başlatır.
+Claude Desktop runs one account per computer. With two accounts, say work and personal, you sign out and back in
+every time you switch, and the two can never be open together. Account switchers swap the sign-in of a single app,
+and restart Claude to do it.
 
-Robz Multi Claude başka bir yol izler: her ek hesap için resmî uygulamayı kendi veri klasörüyle, ayrı bir örnek olarak
-açar. Sonuç, bilgisayarınızda birden çok Claude Desktop kuruluymuş gibi davranan bir düzendir:
+Robz Multi Claude takes another route: for each extra account it opens the official app as a separate instance, on
+its own data folder. The result behaves as if several Claude Desktop apps were installed:
 
-- **Normal Claude'unuz olduğu gibi kalır.** Verisine, Başlat menüsü kaydına, sabitlenmiş düğmesine ve `claude://`
-  bağlantılarına dokunulmaz.
-- **Her ek hesap bir "profil"dir.** Masaüstünde ve Başlat menüsünde kendi kısayolu, kendi rengi ve görev çubuğunda
-  kendi düğmesi olur.
-- **Hepsi aynı anda açık kalabilir.** Birinden çıkış yapmak diğerlerini etkilemez; uygulamalar kapatılıp açılınca her
-  profil kendi girişini hatırlar.
+- **Your regular Claude stays exactly as it is.** Its data, Start menu entry, pinned button and `claude://` links are
+  untouched.
+- **Each extra account is a "profile"**, with its own shortcut on the Desktop and in the Start menu, its own color
+  and its own taskbar button.
+- **All of them stay open at once.** Signing out of one does not affect the others, and every profile remembers its
+  sign-in when you close and reopen it.
 
-## Özellikler
+## Features
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>Aynı anda açık</b><br>
-      Normal Claude'unuz ve istediğiniz kadar profil yan yana çalışır. Her biri resmî uygulamanın ayrı bir örneğidir.</td>
-    <td width="33%" valign="top"><b>Ayrı oturum ve ayarlar</b><br>
-      Her profilin girişi, ayarları ve tercihleri kendi klasöründe tutulur. Sohbet geçmişi zaten hesaba bağlıdır.</td>
-    <td width="33%" valign="top"><b>Kendi rengi, kendi düğmesi</b><br>
-      Profilin simgesi, Claude'un bilgisayarınızda kurulu logosundan seçtiğiniz renkte üretilir. Görev çubuğunda ayrı
-      bir düğme olarak durur ve sabitlenebilir.</td>
+    <td width="33%" valign="top"><b>Side by side</b><br>
+      Your regular Claude and as many profiles as you like run together. Each is a separate instance of the official app.</td>
+    <td width="33%" valign="top"><b>Separate sign-ins and settings</b><br>
+      Each profile keeps its sign-in, settings and preferences in its own folder. Chat history already belongs to the
+      account.</td>
+    <td width="33%" valign="top"><b>Its own color and button</b><br>
+      The profile's icon is made from the Claude logo installed on your computer, in the color you pick. It gets its
+      own taskbar button, which you can pin.</td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><b>Resmî uygulama</b><br>
-      Claude Desktop yamalanmaz, kopyalanmaz, değiştirilmez. Bütün özellikleri ve görünümü aynen kalır.</td>
-    <td width="33%" valign="top"><b>Güncellemelere dayanıklı</b><br>
-      Profiller Claude'un sürümden bağımsız başlatma adıyla (<code>claude-desktop.exe</code>) açılır. Claude
-      güncellenince bütün profiller yeni sürümle açılır.</td>
-    <td width="33%" valign="top"><b>Ayrı Claude Code</b><br>
-      Yeni profillerin Code sekmesi kendi Claude Code klasörünü kullanır; ayarlar, oturumlar ve hafıza hesaplar arasında
-      karışmaz.</td>
+    <td width="33%" valign="top"><b>The official app</b><br>
+      Claude Desktop is never patched, copied or modified. Every feature and the whole look stay the same.</td>
+    <td width="33%" valign="top"><b>Survives updates</b><br>
+      Profiles start through Claude's version-independent launch alias (<code>claude-desktop.exe</code>). When Claude
+      updates, every profile opens on the new version.</td>
+    <td width="33%" valign="top"><b>Its own Claude Code</b><br>
+      A new profile's Code tab uses its own Claude Code folder, so settings, sessions and memory never mix between
+      accounts.</td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><b>Yönetici izni gerekmez</b><br>
-      Her şey kullanıcı klasörünüze kurulur. Windows onay penceresi açılmaz, sistem ayarı değişmez.</td>
-    <td width="33%" valign="top"><b>Veri toplamaz</b><br>
-      Komut hiçbir sunucuya bağlanmaz; oturum, çerez ya da token okumaz. Kodun tamamı bu depodadır.</td>
+    <td width="33%" valign="top"><b>No admin rights</b><br>
+      Everything installs in your user folder. No Windows elevation prompt, no system setting changes.</td>
+    <td width="33%" valign="top"><b>Collects nothing</b><br>
+      The command connects to no server and reads no sessions, cookies or tokens. All the code is in this repository.</td>
   </tr>
 </table>
 
-## Kurulum
+## Installation
 
-**Gerekenler:** Windows 10 ya da 11 ve Claude Desktop'ın güncel sürümü
-([claude.ai/download](https://claude.ai/download) ya da Microsoft Store). Başlatıcıyı derleyen .NET Framework 4
-Windows 10 ve 11'de hazır gelir. Yönetici izni gerekmez.
+**You need:** Windows 10 or 11 and a current Claude Desktop ([claude.ai/download](https://claude.ai/download) or the
+Microsoft Store). The .NET Framework 4 that builds the launcher comes with Windows 10 and 11. No admin rights needed.
 
-**1. Komutu kurun.** Başlat menüsünden **Windows PowerShell**'i açın ve aşağıdaki satırı yapıştırın. Claude
-Desktop'ın içindeki terminali kullanmayın; orada Windows dosya yazımlarını uygulamanın paketine yönlendirir.
+**1. Install the command.** Open **Windows PowerShell** from the Start menu and paste the line below. Don't use the
+terminal inside Claude Desktop: there Windows redirects file writes into the app's package.
 
 ```powershell
 irm https://github.com/kutsalkiremitci/robz-multi-claude/releases/latest/download/install.ps1 | iex
 ```
 
-Kurulum betiği sürüme sabitlenmiş arşivi indirir, SHA-256 özetini doğrular ve `multi-claude` komutunu
-`%USERPROFILE%\.multi-claude` klasörüne kurar. Sonunda ilk ek profil için bir ad ve renk sorar.
+The installer downloads the archive pinned to its version, checks its SHA-256 and installs the `multi-claude` command
+in `%USERPROFILE%\.multi-claude`. At the end it asks for a name and a color for your first extra profile.
 
 <details>
-<summary><b>Kaynak koddan kurmak</b></summary>
+<summary><b>Install from source</b></summary>
 
 ```powershell
 git clone https://github.com/kutsalkiremitci/robz-multi-claude.git
@@ -127,201 +127,195 @@ cd robz-multi-claude
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
-Bu yol hiçbir şey indirmez; klasördeki dosyaları kurar.
+This downloads nothing; it installs the files of the checkout.
 </details>
 
-**2. Profil ekleyin.** Yeni bir PowerShell penceresi açın (PATH değişikliği yeni pencerelerde geçerli olur):
+**2. Add a profile.** Open a new PowerShell window (the PATH change applies to new windows):
 
 ```powershell
-multi-claude add Kisisel
+multi-claude add Work
 ```
 
-Ok tuşlarıyla seçilen bir renk listesi açılır. Rengi doğrudan da verebilirsiniz:
-`multi-claude add Kisisel --color purple`. Masaüstünde ve Başlat menüsünde **Claude Kisisel** kısayolu oluşur.
+A color list opens, which you move through with the arrow keys. You can also give the color directly:
+`multi-claude add Work --color blue`. A **Claude Work** shortcut appears on the Desktop and in the Start menu.
 
-**3. Açın ve giriş yapın.** Kısayola tıklayın ve açılan pencerede diğer hesabınızla
-[giriş yapın](#hesaplara-giriş). Görev çubuğundaki renkli düğmeye sağ tıklayıp **Görev çubuğuna sabitle**
-diyebilirsiniz.
+**3. Open it and sign in.** Click the shortcut and [sign in](#signing-in) with your other account in the window that
+opens. Right-click its colored taskbar button and choose **Pin to taskbar** to keep it there.
 
 > [!TIP]
-> Profil adı İngilizce harf, rakam ve tireden oluşur, en fazla 24 karakterdir: `Kisisel`, `Is`, `Musteri-2` gibi.
-> Renkler: `green`, `blue`, `purple`, `red`, `teal`, `pink`, `gray` ya da `C0392B` gibi bir renk kodu.
+> A profile name is made of English letters, digits and dashes, up to 24 characters: `Work`, `Personal`, `Client-2`.
+> Colors: `green`, `blue`, `purple`, `red`, `teal`, `pink`, `gray`, or a hex value such as `C0392B`.
 
-## Kullanım
+## Usage
 
-| Komut | Ne yapar |
+| Command | What it does |
 |---|---|
-| `multi-claude add <ad>` | Yeni profil ekler ya da var olanın kısayollarını ve rengini yeniler (renk seçiciyle) |
-| `multi-claude add <ad> --color <renk>` | Rengi sormadan verir |
-| `multi-claude add <ad> --claude-code <kip>` | Profilin Claude Code kipini seçer (aşağıda) |
-| `multi-claude list` | Profilleri, hangilerinin açık olduğunu ve Claude Code kiplerini listeler |
-| `multi-claude open <ad>` | Profili açar; kısayolun yaptığının aynısı |
-| `multi-claude code <ad>` | Bu terminalde, profilin kendi klasörüyle Claude Code başlatır |
-| `multi-claude remove <ad>` | Profilin kısayollarını kaldırır; giriş verisi saklanır |
-| `multi-claude doctor` | Bilgisayarı denetler; `--selftest` görev çubuğu etiketlemeyi de dener |
-| `multi-claude uninstall` | Komutu ve bütün profil kısayollarını kaldırır |
+| `multi-claude add <name>` | Adds a profile, or renews an existing one's shortcuts and color (with the color picker) |
+| `multi-claude add <name> --color <color>` | Gives the color without asking |
+| `multi-claude add <name> --claude-code <mode>` | Picks the profile's Claude Code mode (below) |
+| `multi-claude list` | Lists profiles, which ones are open, and their Claude Code modes |
+| `multi-claude open <name>` | Opens a profile, as its shortcut does |
+| `multi-claude code <name>` | Runs Claude Code in this terminal, on the profile's own folder |
+| `multi-claude remove <name>` | Removes a profile's shortcuts; its sign-in data is kept |
+| `multi-claude doctor` | Checks this computer; `--selftest` also tests taskbar tagging |
+| `multi-claude uninstall` | Removes the command and every profile shortcut |
 
-**Claude Code kipleri.** Claude Desktop'ın Code sekmesi ayarlarını, oturumlarını ve hafızasını bir klasörde tutar.
-İki hesap aynı klasörü kullanırsa hesap kayıtları birbirinin üstüne yazılır; bu yüzden her profil bir kip seçer:
+**Claude Code modes.** Claude Desktop's Code tab keeps its settings, sessions and memory in one folder. Two accounts
+on the same folder overwrite each other's account record, so each profile picks a mode:
 
-| Kip | Profilin Code sekmesi neyi kullanır |
+| Mode | The profile's Code tab uses |
 |---|---|
-| `own` | Kendi klasörünü: ayarları, oturumları ve hafızası ayrıdır. Yeni profillerin varsayılanı |
-| `synced` | Kendi klasörünü; ayrıca `~/.claude` içindeki skill, agent, komut ve çıktı stillerinizi ve `CLAUDE.md` dosyanızı kullanır |
-| `shared` | Normal Claude ile ortak `~/.claude` klasörünü |
+| `own` | Its own folder: separate settings, sessions and memory. The default for new profiles |
+| `synced` | Its own folder, plus your skills, agents, commands, output styles and `CLAUDE.md` from `~/.claude` |
+| `shared` | `~/.claude` itself, shared with your regular Claude |
 
-## Hesaplara giriş
+## Signing in
 
-Tarayıcıdan yapılan giriş Claude'a bir `claude://` bağlantısıyla döner ve Windows bu bağlantıyı o an açık olan
-Claude'a, çoğunlukla normal Claude'unuza verir. Profile doğru girmek için:
+A browser sign-in returns to Claude through a `claude://` link, and Windows hands that link to whichever Claude is
+open, usually your regular one. To sign in to the right profile:
 
-- **E-postayla (önerilen):** profilin penceresinde e-posta adresinizi yazın. Gelen e-postadaki bağlantıyı tarayıcıda
-  açın; tarayıcı "Claude'u aç" diye sorarsa **İptal** deyin ve kod isteyin. Kodu profilin penceresine yazın. Bu yol
-  bütün Claude'lar açıkken de çalışır.
-- **Google ya da kurumsal giriş (SSO):** önce diğer bütün Claude'ları kapatın, tepsideki simgeden **Çık** dahil.
-  Sonra profilde giriş yapın.
+- **By e-mail (recommended):** type your e-mail address in the profile's window. Open the link from the e-mail in your
+  browser; if the browser offers to open Claude, choose **Cancel** and ask for a code instead. Type the code in the
+  profile's window. This works with every Claude open.
+- **With Google or single sign-on (SSO):** quit every other Claude first, including **Quit** from the tray icon, then
+  sign in to the profile.
 
-Giriş bir kez yapılır: profil kapatılıp açıldığında, bilgisayar yeniden başlatıldığında da hesabında kalır.
+You sign in once: the profile stays signed in when you close and reopen it, and after a restart.
 
-## Nasıl çalışır
+## How it works
 
-- **Profil, ayrı bir veri klasörüdür.** Claude Desktop, her veri klasörü için ayrı bir örnek çalıştıran bir Electron
-  uygulamasıdır ve girişi o klasörde tutar. Bir profil, resmî uygulamanın `--user-data-dir=<klasör>` ile
-  başlatılmasıdır.
-- **Profil verisi AppData'nın dışındadır:** `%USERPROFILE%\.multi-claude\data\Claude-<ad>`. Microsoft Store uygulaması
-  AppData'ya yazdıklarını kendi paketine yönlendirir; bu konumda klasör Gezgin'de görünür ve uygulama sıfırlansa da
-  silinmez.
-- **Ayrı görev çubuğu düğmesi:** Windows düğmeleri uygulama kimliğine (AppUserModelID) göre gruplar ve bütün Claude
-  pencereleri aynı kimliği taşır. Başlatıcı, profil açık kaldığı sürece onun pencerelerine `MultiClaude.<ad>`
-  kimliğini ve renkli simgeyi verir. Claude giriş sonrasında kendini yeniden başlatsa da etiketler; profil kapanınca
-  kendisi de kapanır.
-- **Önce doğrular:** başlatıcı, pencereleri etiketlemeden önce Claude'un yardımcı işlemlerinin gerçekten profilin
-  klasörünü kullandığını denetler. Aksi hâlde pencerelere dokunmaz.
+- **A profile is a separate data folder.** Claude Desktop is an Electron app that runs one instance per data folder
+  and keeps the sign-in inside it. A profile is the official app started with `--user-data-dir=<folder>`.
+- **Profile data lives outside AppData**, in `%USERPROFILE%\.multi-claude\data\Claude-<name>`. The Store app redirects
+  its AppData writes into its package; here the folder is visible in Explorer and survives an app reset.
+- **Its own taskbar button.** Windows groups buttons by AppUserModelID, and every Claude window declares the same one.
+  While a profile is open, the launcher gives its windows the ID `MultiClaude.<name>` and the colored icon, also after
+  Claude restarts itself once you sign in, and exits when the profile closes.
+- **It checks first.** Before tagging windows, the launcher makes sure Claude's helper processes really use the
+  profile's folder; otherwise it leaves the windows alone.
 
-Ayrıntılar (İngilizce): [docs/how-it-works.md](docs/how-it-works.md) · [docs/troubleshooting.md](docs/troubleshooting.md)
+More: [docs/how-it-works.md](docs/how-it-works.md) · [docs/troubleshooting.md](docs/troubleshooting.md)
 
-## Bilinen sınırlamalar
+## Known limitations
 
-Bazı Claude özellikleri bilgisayar başına bir kez kaydedilir; profiller bunları paylaşır:
+Some Claude features are registered once per computer, so profiles share them:
 
-- **Genel klavye kısayolu (Quick Entry):** bir kısayola yalnız bir uygulama sahip olabilir; önce açılan Claude alır.
-  Profillerin ayarlarında kısayolu kapatın ya da başka bir tuş verin.
-- **Oturum açılışında başlat:** bu ayarı profillerde değiştirmeyin. Store uygulamasının tek bir başlangıç kaydı vardır;
-  bir profilde kapatmak normal Claude'unuz için de kapatabilir.
-- **Claude in Chrome** eşleştirildiği hesapla çalışır. Tarayıcı Claude'u bilgisayar başına tek bir kayıtla bulur;
-  `add`, `open`, `remove` ve `uninstall` bu kaydı normal Claude'unuza geri çevirir, `multi-claude doctor` gösterir.
-- **Uygulama güncellemeleri:** boşta duran bir Claude güncellemeyi kendiliğinden kurabilir ve bu, profiller dahil
-  bütün Claude pencerelerini kapatır. Güncellemeden sonra Claude yalnız normal uygulamayı yeniden açar; profilleri
-  kısayollarından açın.
-- **Tepsi simgeleri ve bildirimler** her örnekte aynı "Claude" olarak görünür. Profilleri birbirinden görev çubuğu
-  düğmeleri ve kısayollar ayırır.
-- **Cowork** aynı anda tek profilde çalışır: Claude, Windows kullanıcısı başına tek bir Cowork sanal makinesi kullanır.
+- **Global keyboard shortcut (Quick Entry):** only one app can own a shortcut; whichever Claude opens first gets it.
+  In each profile's settings, turn the shortcut off or give it another key.
+- **Open at login:** leave this setting alone in profiles. The Store app has a single startup entry, so turning it off
+  in a profile can turn it off for your regular Claude too.
+- **Claude in Chrome** works with the account it was paired with. Browsers find Claude through one entry per computer;
+  `add`, `open`, `remove` and `uninstall` put it back on your regular Claude, and `multi-claude doctor` shows it.
+- **App updates:** an idle Claude may install an update on its own, which closes every Claude window, profiles
+  included. Claude then reopens only the regular app; open your profiles from their shortcuts.
+- **Tray icons and notifications** show as the same "Claude" in every instance. The taskbar buttons and shortcuts are
+  what tell profiles apart.
+- **Cowork** runs in one profile at a time: Claude runs one Cowork virtual machine per Windows user.
 
-## Güvenlik ve gizlilik
+## Security and privacy
 
-- **Girişlerinize dokunmaz.** Oturum bilgilerini, çerezleri ya da token'ları okumaz, kopyalamaz, göndermez. Her
-  profilin girişi kendi klasöründe, Claude'un kendisi tarafından tutulur.
-- **Claude Desktop'ı değiştirmez.** Uygulama dosyalarına dokunmaz, yalnız başlatır.
-- **Ağa bağlanmaz.** `multi-claude` komutu ve başlatıcı hiçbir sunucuya bağlanmaz. İnternetten kurulumda betik yalnız
-  GitHub'daki sürüm arşivini indirir ve içine yazılmış SHA-256 özetiyle doğrular; sürümler GitHub derleme kaynağı
-  kanıtı (build provenance attestation) taşır.
-- **Tarayıcı ayarlarına başlatıcı dokunmaz.** Claude in Chrome kaydını yalnız komutun kendisi düzeltir.
-- **Yönetici izni istemez.** Kullanıcı PATH'ine kendi klasörünü ekler, Başlat menüsüne ve masaüstüne kısayol koyar.
+- **Your sign-ins are left alone.** It never reads, copies or sends sessions, cookies or tokens. Each profile's
+  sign-in lives in its own folder, kept by Claude itself.
+- **Claude Desktop is never modified.** It does not touch the app's files; it only starts the app.
+- **No network.** The `multi-claude` command and the launcher connect to no server. Installing from the internet, the
+  script downloads only the release archive from GitHub and checks it against the SHA-256 written into it; releases
+  carry GitHub build provenance attestations.
+- **The launcher leaves browser settings alone.** Only the command itself repairs the Claude in Chrome entry.
+- **No admin rights.** It adds its own folder to your user PATH and puts shortcuts in the Start menu and on the
+  Desktop.
 
-Güvenlik açığı bildirmek için: [SECURITY.md](SECURITY.md).
+To report a vulnerability: [SECURITY.md](SECURITY.md).
 
-## Sık sorulan sorular
+## FAQ
 
-**Hesapların kullanım sınırları birleşir mi?**
-Hayır. Her profil kendi hesabıyla, o hesabın planı ve sınırlarıyla çalışır.
+**Do profiles combine usage limits?**
+No. Each profile runs on its own account, with that account's plan and limits.
 
-**Normal Claude'um eskisi gibi çalışmaya devam eder mi?**
-Evet. Verisi, Başlat menüsü kaydı, sabitlenmiş düğmesi ve `claude://` bağlantıları değişmez; profiller yalnız kendi
-kısayollarını ekler.
+**Will my regular Claude keep working as before?**
+Yes. Its data, Start menu entry, pinned button and `claude://` links do not change; profiles only add their own
+shortcuts.
 
-**Hesap değiştirme araçlarından farkı ne?**
-Hesap değiştiriciler tek bir Claude'un girişini değiştirir ve Claude'u yeniden başlatır. Robz Multi Claude bütün
-hesapları aynı anda açık tutar ve girişlere hiç dokunmaz; her profil kendi girişini yapar.
+**How is this different from an account switcher?**
+Account switchers swap the sign-in of a single Claude and restart it. Robz Multi Claude keeps every account open at
+once and never touches sign-ins: each profile signs in on its own.
 
-**Claude Code'u her profilde aynı anda kullanabilir miyim?**
-Evet. Yeni profillerin Code sekmesi kendi klasörünü kullandığı için iki hesap aynı `~/.claude` klasörüne yazmaz.
-`--claude-code synced` ile skill'leriniz ve `CLAUDE.md` dosyanız da gelir.
+**Can I use Claude Code in every profile at once?**
+Yes. A new profile's Code tab uses its own folder, so two accounts never write the same `~/.claude`. With
+`--claude-code synced` your skills and `CLAUDE.md` come along too.
 
-**Yerel projelerime diğer profilden devam edebilir miyim?**
-Proje dosyalarınız diskte durduğu için evet: diğer profilin Code sekmesinde aynı klasörü açıp çalışabilirsiniz. Code
-sekmesindeki oturum listesi ise profile ve hesaba bağlıdır; eski konuşmalar diğer profilde listelenmez. Bağlamı
-taşımak için eski oturumda Claude'a kaldığınız yeri bir dosyaya özetletin, yeni oturumda o dosyayı okutun. Aynı
-projede iki profili aynı anda çalıştırmayın.
+**Can I continue my local projects from another profile?**
+Your project files are on disk, so yes: open the same folder in the other profile's Code tab. The Code tab's session
+list belongs to the profile and its account, though, so old conversations are not listed in the other profile. To
+carry the context over, ask Claude in the old session to summarize where you are into a file, and have the new
+session read it. Don't run two profiles on the same project at the same time.
 
-**Bir arayüzü var mı?**
-Henüz yok. Profiller tek bir komutla eklenir; sonrasında her şey masaüstü ve Başlat menüsü kısayollarından yürür.
+**Does it have a graphical interface?**
+Not yet. You add a profile with one command; after that, everything runs from the Desktop and Start menu shortcuts.
 
-**Orijinal multi-claude kuruluysa?**
-Robz Multi Claude aynı komutu, aynı klasörleri ve aynı görev çubuğu kimliklerini kullanır; kurulum onun yerine geçer
-ve profilleriniz olduğu gibi kalır. Her profil için `multi-claude add <ad> --color <renk>` komutunu bir kez çalıştırın;
-kısayolları yeni başlatıcıya geçer.
+**What if the original multi-claude is installed?**
+Robz Multi Claude uses the same command, the same folders and the same taskbar IDs, so the install replaces it and
+your profiles stay as they are. Run `multi-claude add <name> --color <color>` once per profile to move its shortcuts
+to the new launcher.
 
-**Nasıl güncellerim?**
-Kurulum komutunu yeniden çalıştırın. Başlatıcı, kaynağı değiştiğinde bir sonraki `add` ya da `open` komutunda
-kendiliğinden yeniden derlenir.
+**How do I update?**
+Run the install command again. The launcher rebuilds itself on the next `add` or `open` when its source changed.
 
-**macOS ya da Linux'ta çalışır mı?**
-Depoda multi-claude'un macOS ve Linux sürümleri de duruyor ve `install.sh` ile kurulabiliyor. Robz Multi Claude'daki
-değişiklikler Windows içindir ve yalnız Windows'ta test edildi.
+**Does it work on macOS or Linux?**
+The repository still has multi-claude's macOS and Linux versions, installed with `install.sh`. Robz Multi Claude's
+changes are for Windows and were tested on Windows only.
 
-## Kaldırma
+## Uninstall
 
 ```powershell
 multi-claude uninstall
 ```
 
-Profillerin giriş verisi ve kendi Claude Code klasörleri `%USERPROFILE%\.multi-claude\data` içinde kalır; o klasörü
-silerseniz bu profillerden kalıcı olarak çıkmış olursunuz. Normal Claude'unuz etkilenmez.
+Your profiles' sign-in data and their own Claude Code folders stay in `%USERPROFILE%\.multi-claude\data`; delete that
+folder to sign out of those profiles for good. Your regular Claude is not affected.
 
-## Geliştirme
+## Development
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tests\windows.tests.ps1                         # Windows testleri
-powershell -ExecutionPolicy Bypass -File tests\windows-interop.tests.ps1 -EntryPoint Cli # yeni süreçte derleme
-npm install; node scripts/render-banners.mjs                                             # simge ve README görselleri
+powershell -ExecutionPolicy Bypass -File tests\windows.tests.ps1                         # Windows tests
+powershell -ExecutionPolicy Bypass -File tests\windows-interop.tests.ps1 -EntryPoint Cli # build in a fresh process
+npm install; node scripts/render-banners.mjs                                             # icon and README images
 ```
 
 ```
-install.ps1            Windows kurulum betiği (sürüme ve SHA-256 özetine sabitlenir)
+install.ps1            Windows installer (pinned to its version and SHA-256)
 src/windows/
-  multi-claude.ps1     komut: add, list, open, code, remove, doctor, uninstall
-  Launcher.cs          profil başlatıcısı (claude-profile.exe): Claude'u açar, pencereleri etiketler
-  MultiClaude.cs       pencere etiketleme, simge boyama, kısayol kimliği, kullanıcı PATH'i
-  Import-Interop.ps1   MultiClaude.cs'yi PowerShell'e yükler
-src/macos, src/linux   multi-claude'un macOS ve Linux sürümleri
-tests/                 Windows, macOS, Linux ve simge testleri
-docs/                  nasıl çalışır, sorun giderme, README görselleri
-scripts/               simgeyi ve README görsellerini üreten betik
-assets/logo.svg        Robz Multi Claude simgesi
+  multi-claude.ps1     the command: add, list, open, code, remove, doctor, uninstall
+  Launcher.cs          profile launcher (claude-profile.exe): starts Claude, tags its windows
+  MultiClaude.cs       window tagging, icon recoloring, shortcut IDs, the user PATH
+  Import-Interop.ps1   loads MultiClaude.cs into PowerShell
+src/macos, src/linux   multi-claude's macOS and Linux versions
+tests/                 Windows, macOS, Linux and icon tests
+docs/                  how it works, troubleshooting, README images
+scripts/               renders the icon and the README images
+assets/logo.svg        the Robz Multi Claude icon
 ```
 
-**Sürüm yayınlama:** sürüm numarası `src/windows/multi-claude.ps1` (`$Version`), `src/macos/multi-claude` ve
-`src/linux/multi-claude` (`VERSION=`) dosyalarında aynı yapılır, notlar [`CHANGELOG.md`](CHANGELOG.md) dosyasına
-yazılır ve `vX.Y.Z` etiketi gönderilir. İş akışı testleri çalıştırır, arşivleri ve kurulum betiklerini hazırlar,
-SHA-256 özetlerini betiklere yazar ve sürümü kaynak kanıtıyla yayınlar.
+**Releasing:** set the same version in `src/windows/multi-claude.ps1` (`$Version`), `src/macos/multi-claude` and
+`src/linux/multi-claude` (`VERSION=`), write the notes in [`CHANGELOG.md`](CHANGELOG.md) and push a `vX.Y.Z` tag. The
+workflow runs the tests, builds the archives and installers, writes their SHA-256 into the installers and publishes
+the release with provenance attestations.
 
-## Destek ve katkı
+## Support and contributing
 
-- **Hata ve öneriler:** [sorun bildirebilirsiniz](https://github.com/kutsalkiremitci/robz-multi-claude/issues).
-  `multi-claude doctor` çıktısını ve profilin `%USERPROFILE%\.multi-claude\profiles\<ad>\open.log` dosyasını eklemeniz
-  çözümü hızlandırır.
-- **Katkı:** kod, çeviri ya da belge için pull request gönderebilirsiniz. Kurallar: [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Bugs and ideas:** [open an issue](https://github.com/kutsalkiremitci/robz-multi-claude/issues). Adding the output
+  of `multi-claude doctor` and the profile's `%USERPROFILE%\.multi-claude\profiles\<name>\open.log` speeds things up.
+- **Contributing:** pull requests for code, translations or docs are welcome. Guidelines:
+  [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Yasal uyarı
+## Legal notice
 
-- **Bağımsız bir projedir.** Anthropic ile bağlantılı değildir ve Anthropic tarafından onaylanmamıştır. Claude ve
-  Anthropic, Anthropic, PBC'nin ticari markalarıdır; burada yalnız aracın hangi uygulamayla çalıştığını belirtmek için
-  geçer. Depo Claude'a ait hiçbir görsel içermez; profil simgeleri sizin bilgisayarınızda kurulu logodan üretilir.
-- **Hiçbir garanti vermez.** Olduğu gibi sunulur; kullanımından doğan sonuçlar kullanıcıya aittir.
-- **Hesap kurallarına tabidir.** Her profil, sahibinin kendi hesabıyla ve Anthropic'in kullanım koşullarına uygun
-  biçimde kullanılmalıdır. Araç oturumları paylaşmaz, kullanım sınırlarını aşmaz; yalnız resmî uygulamayı ayrı
-  klasörlerle açar.
+- **An independent project.** Not affiliated with or endorsed by Anthropic. Claude and Anthropic are trademarks of
+  Anthropic, PBC, named here only to say which app this tool works with. The repository holds no Claude artwork;
+  profile icons are made on your computer from the logo installed there.
+- **No warranty.** Provided as is; you are responsible for how you use it.
+- **Account rules apply.** Each profile should be used by the account's owner, under Anthropic's terms of use. The
+  tool shares no sessions and lifts no usage limits; it only opens the official app on separate folders.
 
-## Lisans
+## License
 
-Bu proje [MIT lisansı](LICENSE) ile lisanslanmıştır.
+This project is licensed under the [MIT License](LICENSE).
