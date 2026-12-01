@@ -4,6 +4,20 @@ All notable changes are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-01
+
+### Added
+
+- Windows: **Robz-Multi-Claude.exe**, a window over the command, attached to every release. It installs
+  the command on first start (from the files inside it, nothing is downloaded) and does `add`, `open`,
+  `list`, `code`, `remove`, `doctor` and `uninstall` with buttons, by running the command itself. Built
+  from `src/windows-gui/Gui.cs` by `src/windows-gui/build.ps1` with the .NET Framework 4 compiler; the
+  release lists its SHA-256 and attests it. English, or Turkish on a Turkish Windows.
+
+### Changed
+
+- README: English is the default (`README.md`), Turkish is `README.tr.md`.
+
 ## [0.2.0] - 2026-12-01
 
 Robz Multi Claude starts here, as a fork of [multi-claude](https://github.com/thomasog/multi-claude)
@@ -225,6 +239,7 @@ multi-claude's own history.
 - Installers that download a versioned release and verify it against the SHA-256 written into them,
   with build provenance attestations, and offer to add a profile with a color picker.
 
+[0.3.0]: https://github.com/kutsalkiremitci/robz-multi-claude/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/kutsalkiremitci/robz-multi-claude/releases/tag/v0.2.0
 [0.1.9]: https://github.com/thomasog/multi-claude/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/thomasog/multi-claude/compare/v0.1.7...v0.1.8

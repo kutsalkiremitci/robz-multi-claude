@@ -34,6 +34,8 @@ jobs:
           if ($issues -or $nonAscii) { exit 1 }
       - name: Test
         run: .\tests\windows.tests.ps1
+      - name: Build the window (Robz-Multi-Claude.exe)
+        run: .\src\windows-gui\build.ps1 -Out (Join-Path $env:RUNNER_TEMP 'Robz-Multi-Claude.exe')
       - name: Installer interop in a fresh process
         run: .\tests\windows-interop.tests.ps1 -EntryPoint Installer
       - name: CLI interop in a fresh process

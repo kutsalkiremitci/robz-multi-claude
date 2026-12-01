@@ -19,7 +19,7 @@ using System.Threading;
 
 [assembly: System.Reflection.AssemblyTitle("multi-claude profile launcher")]
 [assembly: System.Reflection.AssemblyProduct("multi-claude")]
-[assembly: System.Reflection.AssemblyVersion("0.2.0.0")]
+[assembly: System.Reflection.AssemblyVersion("0.3.0.0")]
 
 namespace MultiClaude {
     public static class Launcher {

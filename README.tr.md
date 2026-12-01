@@ -108,6 +108,20 @@ açar. Sonuç, bilgisayarınızda birden çok Claude Desktop kuruluymuş gibi da
 ([claude.ai/download](https://claude.ai/download) ya da Microsoft Store). Başlatıcıyı derleyen .NET Framework 4
 Windows 10 ve 11'de hazır gelir. Yönetici izni gerekmez.
 
+### Uygulama (en kolayı)
+
+**[Robz-Multi-Claude.exe](https://github.com/kutsalkiremitci/robz-multi-claude/releases/latest/download/Robz-Multi-Claude.exe)**
+dosyasını indirip açın. İlk açılışta `multi-claude` komutunu kullanıcınız için kurar, sonra her şeyi
+düğmelerle yapar: profil ekleme (ad, renk, Claude Code klasörü), açma, rengini değiştirme, Claude Code
+terminali açma, kaldırma, bilgisayarı denetleme ve tamamen kaldırma. Her düğme aşağıdaki komutun aynısını
+çalıştırır.
+
+Exe kod imzalı değildir; Windows SmartScreen "Windows bilgisayarınızı korudu" diyebilir: **Ek bilgi >
+Yine de çalıştır** seçin. Her sürüm SHA-256 özetlerini `SHA256SUMS` dosyasında listeler ve GitHub derleme
+kaynağı kanıtı taşır: `gh attestation verify Robz-Multi-Claude.exe --repo kutsalkiremitci/robz-multi-claude`.
+
+### Komut
+
 **1. Komutu kurun.** Başlat menüsünden **Windows PowerShell**'i açın ve aşağıdaki satırı yapıştırın. Claude
 Desktop'ın içindeki terminali kullanmayın; orada Windows dosya yazımlarını uygulamanın paketine yönlendirir.
 
@@ -254,7 +268,8 @@ taşımak için eski oturumda Claude'a kaldığınız yeri bir dosyaya özetleti
 projede iki profili aynı anda çalıştırmayın.
 
 **Bir arayüzü var mı?**
-Henüz yok. Profiller tek bir komutla eklenir; sonrasında her şey masaüstü ve Başlat menüsü kısayollarından yürür.
+Evet: [Robz-Multi-Claude.exe](#uygulama-en-kolayı). Profillerinizi ve hangisinin açık olduğunu gösterir,
+komutun yaptığını düğmelerle yapar.
 
 **Orijinal multi-claude kuruluysa?**
 Robz Multi Claude aynı komutu, aynı klasörleri ve aynı görev çubuğu kimliklerini kullanır; kurulum onun yerine geçer
@@ -293,6 +308,9 @@ src/windows/
   Launcher.cs          profil başlatıcısı (claude-profile.exe): Claude'u açar, pencereleri etiketler
   MultiClaude.cs       pencere etiketleme, simge boyama, kısayol kimliği, kullanıcı PATH'i
   Import-Interop.ps1   MultiClaude.cs'yi PowerShell'e yükler
+src/windows-gui/
+  Gui.cs               uygulama (Robz-Multi-Claude.exe): komutun üstünde bir pencere
+  build.ps1            derler: powershell -File src\windows-gui\build.ps1
 src/macos, src/linux   multi-claude'un macOS ve Linux sürümleri
 tests/                 Windows, macOS, Linux ve simge testleri
 docs/                  nasıl çalışır, sorun giderme, README görselleri

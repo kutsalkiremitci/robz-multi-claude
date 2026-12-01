@@ -17,8 +17,25 @@ jobs:
   test:
     uses: ./.github/workflows/ci.yml
 
-  release:
+  # The window over the command, built from source with the .NET Framework 4 compiler Windows has.
+  gui:
     needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build Robz-Multi-Claude.exe
+        shell: powershell
+        run: .\src\windows-gui\build.ps1 -Out dist\Robz-Multi-Claude.exe
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gui
+          path: dist/Robz-Multi-Claude.exe
+          if-no-files-found: error
+
+  release:
+    needs: [test, gui]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -39,16 +56,21 @@ jobs:
           grep -q "^VERSION=$v$" src/linux/multi-claude
           grep -q "^## \[$v\]" CHANGELOG.md
 
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gui
+          path: dist
+
       - name: Build archives and stamp the installers
         run: |
-          mkdir dist
+          test -s dist/Robz-Multi-Claude.exe
           zip -qr dist/multi-claude.zip src LICENSE README.md
           tar -czf dist/multi-claude.tar.gz src LICENSE README.md
           zip_sha=$(sha256sum dist/multi-claude.zip | cut -d' ' -f1)
           tar_sha=$(sha256sum dist/multi-claude.tar.gz | cut -d' ' -f1)
           sed -e "s/__VERSION__/$GITHUB_REF_NAME/" -e "s/__SHA256__/${zip_sha^^}/" install.ps1 > dist/install.ps1
           sed -e "s/__VERSION__/$GITHUB_REF_NAME/" -e "s/__SHA256__/$tar_sha/" install.sh > dist/install.sh
-          (cd dist && sha256sum multi-claude.zip multi-claude.tar.gz install.ps1 install.sh > SHA256SUMS)
+          (cd dist && sha256sum multi-claude.zip multi-claude.tar.gz install.ps1 install.sh Robz-Multi-Claude.exe > SHA256SUMS)
 
       # Release pages keep single line breaks, so wrapped list items are joined back into one line.
       - name: Release notes from the changelog

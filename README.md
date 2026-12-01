@@ -108,6 +108,19 @@ its own data folder. The result behaves as if several Claude Desktop apps were i
 **You need:** Windows 10 or 11 and a current Claude Desktop ([claude.ai/download](https://claude.ai/download) or the
 Microsoft Store). The .NET Framework 4 that builds the launcher comes with Windows 10 and 11. No admin rights needed.
 
+### The app (easiest)
+
+Download **[Robz-Multi-Claude.exe](https://github.com/kutsalkiremitci/robz-multi-claude/releases/latest/download/Robz-Multi-Claude.exe)**
+and open it. It installs the `multi-claude` command for your user on first start, then does everything with
+buttons: add a profile (name, color, Claude Code folder), open it, change its color, open a Claude Code
+terminal, remove it, check the PC and uninstall. Each button runs the same command shown below.
+
+The exe is not code-signed, so Windows SmartScreen may say "Windows protected your PC": choose **More info >
+Run anyway**. Every release lists its SHA-256 in `SHA256SUMS` and carries a GitHub build provenance
+attestation: `gh attestation verify Robz-Multi-Claude.exe --repo kutsalkiremitci/robz-multi-claude`.
+
+### The command
+
 **1. Install the command.** Open **Windows PowerShell** from the Start menu and paste the line below. Don't use the
 terminal inside Claude Desktop: there Windows redirects file writes into the app's package.
 
@@ -250,7 +263,8 @@ carry the context over, ask Claude in the old session to summarize where you are
 session read it. Don't run two profiles on the same project at the same time.
 
 **Does it have a graphical interface?**
-Not yet. You add a profile with one command; after that, everything runs from the Desktop and Start menu shortcuts.
+Yes: [Robz-Multi-Claude.exe](#the-app-easiest). It shows your profiles, whether each is open, and does with
+buttons what the command does.
 
 **What if the original multi-claude is installed?**
 Robz Multi Claude uses the same command, the same folders and the same taskbar IDs, so the install replaces it and
@@ -288,6 +302,9 @@ src/windows/
   Launcher.cs          profile launcher (claude-profile.exe): starts Claude, tags its windows
   MultiClaude.cs       window tagging, icon recoloring, shortcut IDs, the user PATH
   Import-Interop.ps1   loads MultiClaude.cs into PowerShell
+src/windows-gui/
+  Gui.cs               the app (Robz-Multi-Claude.exe): a window over the command
+  build.ps1            builds it: powershell -File src\windows-gui\build.ps1
 src/macos, src/linux   multi-claude's macOS and Linux versions
 tests/                 Windows, macOS, Linux and icon tests
 docs/                  how it works, troubleshooting, README images

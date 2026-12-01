@@ -51,3 +51,6 @@ shellcheck install.sh src/linux/multi-claude tests/linux.sh
 - `install.ps1` and `install.sh` must keep their `__VERSION__` and `__SHA256__` placeholders; the
   release workflow fills them in.
 - Keep the README short. Details belong in `docs/`.
+- The Windows app (`src/windows-gui/Gui.cs`) only runs the command: behavior lives in
+  `multi-claude.ps1`, never in the window. If a command's output changes, check how `RefreshList`
+  reads `list`.
